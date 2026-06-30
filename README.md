@@ -6,29 +6,9 @@ A modern and responsive movie discovery web application built using **React.js**
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** *(Add your Vercel link after deployment)*
+🔗 Live Website:
 
-Example:
-
-https://movie-explorer.vercel.app
-
----
-
-## 📸 Screenshots
-
-Add screenshots after deployment.
-
-### Home Page
-
-<img src="screenshots/home.png" width="900">
-
-### Movie Details
-
-<img src="screenshots/details.png" width="900">
-
-### Favorites
-
-<img src="screenshots/favorites.png" width="900">
+movie-explorer-5q4l483mu-divyansh8.vercel.app
 
 ---
 
@@ -58,11 +38,11 @@ Add screenshots after deployment.
 * Axios
 * Vite
 
-### API
+API
 
 * TMDB (The Movie Database) API
 
-### Deployment
+Deployment
 
 * Vercel
 
@@ -157,10 +137,9 @@ VITE_TMDB_API_KEY=YOUR_TMDB_API_KEY
 
 # 👨‍💻 Author
 
-**Divyansh Purohit**
+Divyansh Purohit
 
-* GitHub: https://github.com/YOUR_GITHUB_USERNAME
-* LinkedIn: *(Add your LinkedIn profile)*
+* GitHub: https://github.com/Divyansh-399
 
 ---
 
