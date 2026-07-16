@@ -4,6 +4,7 @@ import Hero from "../components/Hero";
 import SearchBar from "../components/SearchBar";
 import GenreFilter from "../components/GenreFilter";
 import MovieSection from "../components/MovieSection";
+import Footer from "../components/Footer";
 import Spinner from "../components/Spinner";
 import api from "../services/api";
 
@@ -150,6 +151,7 @@ function Home() {
           />
         </>
       )}
+      <Footer />
     </div>
   );
 }
